@@ -26,6 +26,13 @@ We have transformed a basic HTML structure into a professional-grade UI. Here is
 *   **YouTube Embed Logic**: Troubleshot why standard `<video>` tags don't work with YouTube URLs and implemented the correct `<iframe>` embed code with autoplay and muted parameters.
 *   **Responsive Media**: Used `object-fit: cover` to ensure videos and images fill their containers without stretching.
 
+### 5. Implementation of Page 2 (Basic Info)
+*   **Structured Content**: Created a dedicated "About Us" section within `#page2` containing high-level information about Salesforce's mission and core technology.
+*   **Info Cards**: Implemented a responsive grid of three info cards highlighting "Customer 360", "AI-Driven Insights", and "Trusted & Secure" features, using Remix Icons for visual clarity.
+*   **Hover Animations**: Added subtle lift-up animations and box-shadow transitions to the info cards for an interactive user experience.
+*   **Call to Action (CTA)**: Included clear primary and secondary buttons ("Learn More" and "Contact Sales") to drive user engagement on the second page.
+*   **Anchor Navigation**: Updated the header navigation so the "About Us" link smoothly anchors to the second page section.
+
 ## 🛠️ Built With
 *   **HTML5**: Semantic structure.
 *   **CSS3**: Custom variables, Flexbox layout, and modern animations.
